@@ -3,7 +3,6 @@
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python)](https://www.python.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange?logo=tensorflow)](https://tensorflow.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![GitHub Stars](https://img.shields.io/github/stars/YOUR_USERNAME/fmri-brain-scan-analysis?style=social)](https://github.com/YOUR_USERNAME/fmri-brain-scan-analysis)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/fmri-brain-scan-analysis/blob/main/notebooks/full_pipeline.ipynb)
 
 > An end-to-end AI pipeline for brain MRI/fMRI analysis using the Kaggle API,
